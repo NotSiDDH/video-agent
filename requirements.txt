@@ -1,0 +1,24 @@
+# Auteur — desktop AI video editing agent
+# Runtime dependencies (Python 3.12+)
+
+# Desktop UI
+PySide6>=6.8,<6.11
+
+# AI reasoning (primary provider)
+google-genai>=1.0,<2
+
+# Core utilities
+pydantic>=2.7,<3
+jsonschema>=4.22,<5
+PyYAML>=6.0,<7
+python-dotenv>=1.0,<2
+platformdirs>=4.2,<5
+keyring>=25,<26
+Pillow>=10.3,<13
+numpy>=1.26,<3
+
+# Speech transcription and timestamps
+faster-whisper>=1.1,<2
+
+# Authorized media downloads
+yt-dlp>=2025.1.1

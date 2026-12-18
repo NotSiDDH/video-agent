@@ -1,0 +1,10 @@
+{
+  "name": "auteur-hyperframes",
+  "version": "0.1.0",
+  "description": "Hyperframes frontend and video processing client",
+  "private": true,
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "hyperframes": "0.10.46"
+  }
+}

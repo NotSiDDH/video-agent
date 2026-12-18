@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  auteur:
+    build: .
+    container_name: auteur-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./outputs:/app/outputs
+      - ./logs:/app/logs
+    ports:
+      - "8000:8000"
+    command: ["auteur", "worker", "--verbose"]

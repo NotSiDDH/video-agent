@@ -1,0 +1,59 @@
+{
+  "collection": "HyperFrames upstream skills",
+  "upstream": "https://github.com/heygen-com/hyperframes",
+  "commit": "dadf751cd31ec48ef477a0d7a86768c4710f3200",
+  "license": "Apache-2.0",
+  "version": "0.10.46",
+  "fetched_at": "2026-12-17",
+  "skills": {
+    "hyperframes": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "a534c426671ff3dbb30de3afc9cbff4c65adf64e4e33af1a58c42d78f47c3e8c",
+      "file_count": 87,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/hyperframes"
+    },
+    "hyperframes-cli": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "e58ca57067811907246610edb6d78ae054f394b0cd380887f13d3e3d10636d4f",
+      "file_count": 14,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/hyperframes-cli"
+    },
+    "hyperframes-registry": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "5464851affeba5a3c0364687c4c991bfa4036923db2232ff2087f21a156db999",
+      "file_count": 13,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/hyperframes-registry"
+    },
+    "media-use": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "f21883199be939cf94384ba410d54616b51aad2216f3874c7ae68edac0331934",
+      "file_count": 140,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/media-use"
+    },
+    "reverse-any-video": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "6b06a622a77d154ecd174602154a703de23f7af53938457a6a127bf898f2c8b2",
+      "file_count": 5,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/reverse-any-video"
+    },
+    "style-sampling": {
+      "version": "0.10.46",
+      "author": "HeyGen / HyperFrames",
+      "license": "Apache-2.0",
+      "tree_sha256": "9102d6095aebe13d0b0b62d8bb9447f57761cd733cbde3d00a3d453741c7a127",
+      "file_count": 2,
+      "upstream": "https://github.com/heygen-com/hyperframes/tree/dadf751cd31ec48ef477a0d7a86768c4710f3200/skills/style-sampling"
+    }
+  },
+  "note": "Bundled skills are reference documentation for HyperFrames workflows. They are trusted, read-only app resources."
+}
